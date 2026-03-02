@@ -22,7 +22,7 @@ body, html {
 }
 
 .message {
-    color: red; /* User requested red text */
+    color: green; /* User requested green text */
     font-size: 5rem; /* Large enough for signage */
     font-weight: bold;
     text-align: center;
